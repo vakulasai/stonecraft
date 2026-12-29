@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-canvas: #f7f4ef;
+  --color-surface: #ffffff;
+  --color-surface-muted: #efeae1;
+  --color-ink: #1f1d1a;
+  --color-ink-muted: #665f57;
+  --color-border-hairline: #e4ddd2;
+  --color-accent: #8c6a4a;
+  --color-accent-hover: #73553a;
+  --color-success: #2f6b4f;
+  --color-warning: #9a6518;
+  --color-danger: #9e3535;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display-serif {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle print styling for downloadable Quotations & Invoices */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-document,
+  #printable-document * {
+    visibility: visible;
+  }
+  #printable-document {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 24px;
+  }
+}

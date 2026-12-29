@@ -1,0 +1,6 @@
+{
+  "name": "SBMS 2.0",
+  "description": "Smart Business & Interior Management System for marble, granite, tiles, sanitaryware, kitchen, and bathroom showrooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
